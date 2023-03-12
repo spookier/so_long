@@ -6,7 +6,7 @@
 #    By: spookier <spxxky.dev@gmail.com>            +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2022/11/09 14:13:22 by spookier           #+#    #+#              #
-#    Updated: 2022/12/15 18:02:38 by spookier          ###   ########.fr        #
+#    Updated: 2023/03/12 12:06:18 by spookier          ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
@@ -61,6 +61,7 @@ LIBFT = ft_atoi \
 		ft_lstmap \
 	  	ft_lstnew \
 		ft_lstsize \
+		ft_strcpy \
 
 GNL = get_next_line \
       		get_next_line_utils \
